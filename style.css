@@ -1,0 +1,232 @@
+.pokemonCard{
+  position:relative;
+  left:700px;
+  top:30px;
+  width:300px;
+  height:400px;
+  /*
+  background-color: rgba(124, 252, 0, 0.6);
+  border:15px inset;
+  border-radius: 10px;
+  */
+  background-image: 
+    linear-gradient(rgba(201,221,10,0.6), rgba(178,252,0,0.55)),
+    url("https://assets.codepen.io/16231531/bckGrnd2.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 15px solid #c4c4bc;
+  border-radius: 10px;
+  box-shadow:
+    inset 0 3px 10px rgba(255,255,255,0.5),
+    inset 0 -30px 76px rgba(0,0,0,0.40),
+    0 -10px 100px rgba(0,0,0,0.25);
+  
+}
+
+
+.ArtBox{
+  position:absolute;
+  border:5px inset silver;
+  height:150px;
+  width:265px;
+  left: 12.5px;
+  top:30px;
+  background-color: black;
+  border-radius: 5px;
+}
+.cardArt{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 2px;
+}
+.stage{
+  border-radius: 7px;
+  background-color: #d9d9d9;
+  border: 1px solid #888;
+  box-shadow: inset 0 1px 2px rgba(0,0,0,0.2);
+  font-family: 'Trebuchet MS', sans-serif;
+  letter-spacing: 1.2px; 
+  font-size: 9px;
+  font-style: italic;
+  display: flex;
+  justify-content: center;
+  align-items: center;      
+  position: absolute;
+  height:10px;
+  width:50px;
+  left:-4px;
+  top:-2px
+}
+.typeIcon{
+  background-color: #ffffff;
+  fill: black;
+  border: 2px solid #2cd22c; 
+  border-radius: 100%;
+  transform: rotate(-6deg);
+}
+.Header{
+  position: relative;
+  top: 0px;
+  width: 300px;
+  height: 30px;
+}
+.box{
+  top:3px;
+  position: relative;
+  left: 53px;
+  width: 100px;
+  height: 20px;
+  font-family: Verdana, sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.hpContainer{
+  position: absolute;
+  top: -1px;
+  right: 35px;
+  display: flex;
+  align-items:baseline;
+  gap: 0.4px;
+}
+
+.hpText{
+  font-family: "Arial Narrow", Arial, sans-serif;
+  font-size: 7px;
+  font-weight: 700;
+}
+
+.hpNumber{
+  font-family: "Arial Narrow", Arial, sans-serif;
+  font-size: 29px;
+  font-weight: 700;
+}
+.artBar{
+  position: relative;
+  width: 280px;
+  height: 12px;
+  left: 10px;
+  top: 155px;
+  background-color: silver;
+  border-radius: 2px;
+}
+.artBarText{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 7px;
+  color: #333;
+  text-align: center;
+  line-height: 12px;
+}
+.Attacks{
+  position: absolute;
+  left: 15px;
+  top: 205px;
+  width: 270px;
+}
+
+.Attack1{
+  padding: 10px 6px;
+  position: relative;
+  left: 50px;
+  top: 10px;
+}
+
+.Attack2{
+  position: absolute;
+  left: 50px;
+  padding: 10px 6px;
+}
+
+.AttackName{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.AttackDesc{
+  margin-top: 2px;
+  margin-left: 2px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 9px;
+  line-height: 1.15;
+}
+
+.AttackDamage{
+  position: absolute;
+  right: -100px;
+  top: 11px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.BottomStats{
+  position: absolute;
+  left: 10px;
+  top: 334px;
+  width: 280px;
+  height: 13px;
+  border-top: 2px solid rgba(192,192,192,0.8);
+  border-bottom:2px solid rgba(192,192,192,0.8);
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  padding: 0px 1px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 6px;
+  font-weight: 1000;
+}
+
+.FlavorText{
+  position: absolute;
+  left: 120px; 
+  top: 360px;
+  width: 180px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight:1000;
+  font-size: 7.8px;
+  line-height: 1.25;
+  color: rgba(0,0,0,0.75);
+    letter-spacing: 0.2px;
+  transform: scaleX(0.88);     
+  transform-origin: center;
+  word-wrap: break-word; 
+}
+.Copyright{
+  position: absolute;
+  left: 103px;
+  bottom: -13px;
+
+  width: 270px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 5px;
+  color: rgba(0,0,0,0.7);
+}
+.bottomLeftInfo{
+  position:absolute;
+  bottom:11px;
+  left:8px;
+  width:80px;
+  background:
+    linear-gradient(rgba(501,221,,0.6), rgba(178,152,0,0.6));
+}
+
+.bottomLeftImg{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  opacity:.159
+}
+.NewIcon { 
+  background-color: #000000;
+  fill: black;
+  border: 2px solid #C8C8C8; 
+  border-radius: 100%;
+}
+.Weakness{
+  margin-left: -26.9px;
+  font-size: 11px;
+}
